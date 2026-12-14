@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#b9e3f7">
+  <title>Entre Estrelas ♡</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+
+  <div class="cloud cloud-one"></div>
+  <div class="cloud cloud-two"></div>
+  <div class="cloud cloud-three"></div>
+
+  <main>
+
+    <!-- TELA INICIAL -->
+    <section id="welcome" class="screen">
+      <div class="welcome-content">
+        <span class="little-star">✦</span>
+        <h1>Entre Estrelas</h1>
+        <p>Para a mulher que me ensinou que o amor é azulzinho.</p>
+        <button id="openLetter">uma cartinha para você ♡</button>
+      </div>
+    </section>
+
+    <!-- CARTINHA -->
+    <section id="letter" class="screen hidden">
+      <div class="paper">
+        <span>♡ uma cartinha</span>
+
+        <h2>Para você, nenem.</h2>
+
+        <p>Eu não sei exatamente como começar a explicar o motivo de ter criado esse espaço, mas sei que ele nasceu de um sentimento muito sincero: o amor que sinto por você.</p>
+
+        <p>A nossa história é importante demais para mim, e mesmo que agora estejamos seguindo caminhos diferentes, isso não apaga o carinho, a admiração e tudo aquilo que construímos.</p>
+
+        <p>Eu sei que existem coisas que precisam de tempo. Sei que precisamos nos reencontrar individualmente, compreender nossos sentimentos, cuidar das nossas feridas e aprender com tudo o que aconteceu.</p>
+
+        <p>Criei esse cantinho pensando nisso.</p>
+
+        <p>Quero que você tenha um lugar onde possa escrever tudo o que sentir, sem medo de julgamentos, sem precisar escolher palavras bonitas e sem precisar esconder absolutamente nada.</p>
+
+        <p>Aqui você pode falar sobre mim, sobre você, sobre nós, sobre o que te machuca, o que te alegra, o que sente falta ou até sobre coisas que não tenham nada a ver comigo.</p>
+
+        <p>E quero deixar uma coisa muito clara: você não precisa compartilhar nada comigo.</p>
+
+        <p>Tudo o que escrever pode ser exclusivamente seu. Mas, se em algum momento sentir vontade de me deixar ler, vou receber suas palavras com todo o carinho e respeito.</p>
+
+        <p>Não criei esse espaço para apressar nada, cobrar respostas ou fazer você se sentir responsável pelos meus sentimentos.</p>
+
+        <p>Criei porque te amo, porque quero que você fique bem e porque, independentemente do que o futuro reserve, desejo que a nossa história seja lembrada com carinho.</p>
+
+        <p>Tenho esperança de que um dia possamos nos encontrar novamente, mais maduras, mais inteiras e mais preparadas para viver algo bonito.</p>
+
+        <p>Até lá, cuide de você.</p>
+
+        <p>Com amor. ♡</p>
+
+        <button id="enterSite">entrar no nosso cantinho ♡</button>
+      </div>
+    </section>
+
+    <!-- SITE PRINCIPAL -->
+    <section id="app" class="hidden">
+
+      <header>
+        <span>☁️</span>
+        <h1>Entre Estrelas</h1>
+        <p>um pedacinho de céu para você.</p>
+      </header>
+
+      <!-- CARTÕES -->
+      <section class="section">
+        <h2>Um carinho para você ♡</h2>
+        <p class="subtitle">pequenas coisas que quero te lembrar.</p>
+
+        <div class="message-card">
+          <span class="star">✦</span>
+          <p id="surpriseMessage" class="hidden"></p>
+          <button id="surpriseCard">CLIQUE!</button>
+          <button id="nextCard" class="hidden">próximo carinho ♡</button>
+        </div>
+      </section>
+
+      <!-- DIÁRIO -->
+      <section class="section diary-section">
+        <h2>Meu céu particular</h2>
+        <p class="subtitle">
+          Um lugar só seu. Escreva o que quiser, quando quiser.
+        </p>
+
+        <div class="diary-paper">
+          <form id="entryForm">
+            <label for="entryTitle">Dê um título ao seu dia (se quiser)</label>
+            <input
+              id="entryTitle"
+              type="text"
+              placeholder="Um dia especial..."
+              maxlength="100"
+            >
+
+            <label for="entryBody">O que está passando pela sua cabeça?</label>
+            <textarea
+              id="entryBody"
+              rows="7"
+              placeholder="Pode escrever. Aqui não existe julgamento..."
+              required
+            ></textarea>
+
+            <button type="submit">guardar no meu céu ♡</button>
+          </form>
+
+          <p id="entryStatus" class="status"></p>
+        </div>
+
+        <div class="entries-header">
+          <h3>Minhas lembranças</h3>
+          <button id="exportDiary" class="secondary-button">
+            salvar uma cópia
+          </button>
+        </div>
+
+        <div id="myEntries"></div>
+
+        <p class="privacy-note">
+          ♡ Seus textos são privados e ficam salvos neste navegador.
+          Você decide se e quando deseja mostrar alguma coisa.
+        </p>
+      </section>
+
+      <footer>
+        feito com carinho, para você. ♡
+      </footer>
+
+    </section>
+  </main>
+
+</body>
+</html>
